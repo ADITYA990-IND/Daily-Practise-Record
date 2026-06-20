@@ -4,3 +4,5 @@
  # Day 2 - At Gorakhpur for Picth Hustle Event - 12/06/2026.
 
  # Day 3 - Reached Lucknow  - 14/06/2026.
+
+ # Day 4 - Assignment 3A submitted (@1M1B)  - 20/06/2026.
